@@ -1,0 +1,6 @@
+{
+  "name": "Stonehouse Bakehouse",
+  "description": "Stone-milled sourdough loaves, fermented rye, and morning viennoiserie baked fresh daily for neighborhood pickup and local hospitality partners.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
